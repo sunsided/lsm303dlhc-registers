@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **This repository is archived.** `lsm303dlhc-registers` now lives in
 > [sunsided/lsm303dlhc](https://github.com/sunsided/lsm303dlhc/tree/main/lsm303dlhc-registers), next to the driver.
-> Releases from 0.3 on are tagged `lsm303dlhc-registers-vX.Y.Z` there; issues and pull requests go there too.
+> New releases are tagged `lsm303dlhc-registers-vX.Y.Z` there; issues and pull requests go there too.
 
 [![Crates.io][crates-image]][crates-link]
 [![Docs][docs-image]][docs-link]
