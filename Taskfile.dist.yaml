@@ -97,6 +97,8 @@ tasks:
     desc: Check formatting without modifying files
     cmds:
       - cargo fmt --all --check
+      # The fuzz crate is a separate workspace that cargo fmt --all does not reach.
+      - cargo fmt --all --check --manifest-path fuzz/Cargo.toml
 
   lint:
     desc: Run all linters
