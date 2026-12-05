@@ -66,6 +66,10 @@ def diagrams(path):
 
         body.append(text)
 
+    # A block still open at the end of the file is truncated: report it rather than drop it.
+    if start is not None:
+        yield start, "\n".join(body) + "\n"
+
 
 def puppeteer_args(workdir):
     """Return extra mmdc arguments that disable the Chromium sandbox when requested."""
