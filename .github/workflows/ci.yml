@@ -118,7 +118,7 @@ jobs:
           # MSVC's link.exe keeps unused references, so defmt fails to link without a
           # logger. Host tests have none; clippy and the embedded builds cover defmt.
           - os: windows-latest
-            features: --features=async
+            features: --no-default-features
     env:
       FEATURES: ${{ matrix.features }}
     steps:
@@ -145,7 +145,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # The test job covers --all-features; this covers the blocking-only builds.
+        # The test job covers --all-features; this covers the builds without defmt.
         include:
           - name: default
             flags: ""

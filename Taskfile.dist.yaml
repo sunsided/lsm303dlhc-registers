@@ -81,7 +81,7 @@ tasks:
       - cargo kani --workspace
 
   test:features:
-    desc: Run the tests with default and without default features (blocking driver only)
+    desc: Run the tests with default and without default features (without defmt)
     cmds:
       - cargo test --workspace
       - cargo test --workspace --no-default-features
